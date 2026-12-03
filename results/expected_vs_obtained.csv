@@ -1,0 +1,7 @@
+Requirement,Expected,Obtained,Passed
+Repair median >= Penalty median,Yes,Yes,True
+Penalty median >= 97%,Yes,Yes,True
+Repair median >= 97%,Yes,Yes,True
+20 Penalty runs,20,20,True
+20 Repair runs,20,20,True
+Equal evaluation budget,18060,18060,True
