@@ -50,3 +50,26 @@ Mindkét változat teljesítette a 97%-os követelményt.
 - `results/expected_vs_obtained.csv`
 
 A részletes értelmezés a `report.md` fájlban található.
+
+## Futtatás
+
+1. Klónozd a GitHub-repozitóriumot.
+2. Telepítsd a szükséges függőségeket:
+
+   pip install -r requirements.txt
+
+3. Nyisd meg a PH06_Buntetes_vs_javitas.ipynb fájlt
+   Visual Studio Code-ban.
+
+4. Válaszd ki a Python kernelt.
+
+5. Futtasd le a notebook összes celláját.
+
+## Leadandók
+
+- PH06_Buntetes_vs_javitas.ipynb
+- results/expected_vs_obtained.csv
+- report.md
+
+A további kísérleti eredmények és ábrák szintén
+megtalálhatók a repositoryban.
