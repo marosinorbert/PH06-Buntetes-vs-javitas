@@ -55,8 +55,29 @@ eredményeinek teljes egyezését mutatja.
 Az eredmények alapján egyik módszer sem mutatott előnyt
 a végső medián megoldásminőség tekintetében.
 
-### 5. Következtetés
+### 5. Konvergencia és futási idő
+
+A 97%-os célértéket a Penalty változat mediánosan
+660 kiértékelés, míg a Repair változat 300 kiértékelés
+után érte el.
+
+A mért futási idők mediánja a Penalty esetében
+0,256 másodperc, a Repair esetében 0,351 másodperc volt.
+
+A Repair operátor tehát kevesebb kiértékelés mellett
+érte el a célértéket, ugyanakkor a javítási műveletek
+nagyobb számítási időt igényeltek.
+
+A futási idők a használt számítógép és futtatási
+környezet teljesítményétől is függnek.
+
+### 6. Következtetés
 
 Mindkét algoritmus teljesítette az elvárt minőségi
 követelményeket. A végső medián alapján azonos
 teljesítményt nyújtottak.
+
+A Repair változat gyorsabban érte el a 97%-os
+megoldási küszöböt kiértékelésszám alapján, míg
+a Penalty változat rövidebb medián futási idővel
+rendelkezett.
