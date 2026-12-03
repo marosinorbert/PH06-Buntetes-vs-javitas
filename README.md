@@ -30,3 +30,23 @@ A vizsgálat során két megközelítést alkalmazunk:
 - NumPy
 - Matplotlib
 - Colab notebook
+
+## Eredmények
+
+A 20-20 futtatás alapján mindkét algoritmusváltozat
+450-es medián megoldásértéket ért el.
+
+Mindkét változat teljesítette a 97%-os követelményt.
+
+### Eredményábrák
+
+- `figures/boxplot.png`
+- `figures/convergence.png`
+
+### Eredményfájlok
+
+- `results/experiment_results.csv`
+- `results/median_iqr_comparison.csv`
+- `results/expected_vs_obtained.csv`
+
+A részletes értelmezés a `report.md` fájlban található.
